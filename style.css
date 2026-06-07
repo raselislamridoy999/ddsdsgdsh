@@ -1,0 +1,29 @@
+.navbar .nav-link {
+    color: white;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #ffd700;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.navbar .nav-link:active {
+    color: #ffeb3b;
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+.navbar .nav-link.active {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.25);
+    border-radius: 0.25rem;
+}
+
+.navbar {
+    transition: background-color 0.2s ease;
+}
+
+.navbar:hover {
+    background-color: #cc0000;
+}
